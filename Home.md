@@ -2,7 +2,7 @@ Welcome to the Markdown wiki!
 
 # Wiki Marcel
 
-[[https://github.com/xel10/Markdown/blob/master/logowot.png]]
+[[https://github.com/xel10/Markdown/blob/master/Imagenes/logowot.png]]
 
 
 
