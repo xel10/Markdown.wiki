@@ -1,5 +1,6 @@
 #  Mapas
 
+Las batallas de World of Tanks se desarrollan en mapas con diferentes ambientaciones que se pueden clasificados según su topología: verano, invierno, desierto y especiales.
 
 ## Mapas activos
 -￼Minsk
@@ -94,18 +95,30 @@
 
 ## Mapas eliminados
 
-Ruinberg en llamas
+-Ruinberg en llamas
 
-Valle sagrado
-Mittengard
-Jarkóv
-Planta industrial
-Pearl River
-Komarin
-Puerto
-Noroeste
-Pueblo oculto
-Risco del dragón
-Costa Sur
-Severogorsk
-Stalingrado
+-Valle sagrado
+
+-Mittengard
+
+-Jarkóv
+
+-Planta industrial
+
+-Pearl River
+
+-Komarin
+
+-Puerto
+
+-Noroeste
+
+-Pueblo oculto
+
+-Risco del dragón
+
+-Costa Sur
+
+-Severogorsk
+
+-Stalingrado
