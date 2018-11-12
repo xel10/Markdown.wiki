@@ -1,8 +1,7 @@
 #  Mapas
 
 
-￼##  Mapas activos
-
+## Mapas activos
 -￼Minsk
 
 ￼-Studzianki
@@ -79,7 +78,7 @@
 
 ￼￼￼
 
-##  Mapas en desarrollo
+## Mapas en desarrollo
 
 -Autovía
 
@@ -93,7 +92,7 @@
 
 ￼
 
-￼￼￼##  Mapas eliminados￼
+## Mapas eliminados
 
 Ruinberg en llamas
 
