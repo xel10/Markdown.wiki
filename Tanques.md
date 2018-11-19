@@ -10,20 +10,20 @@ Ejemplos tankes
 
 [[https://github.com/xel10/Markdown/blob/master/Imagenes/28fe736ebd284cf4b0aad45e4e8f66ef.png]]
 
-Mutz
+# Mutz
 
 [[https://github.com/xel10/Markdown/blob/master/Imagenes/8772d41dba2d4da2bf0aae7ba0f78aec.png]]
 
-IS-6
+# IS-6
 
 [[https://github.com/xel10/Markdown/blob/master/Imagenes/is-6_-_5th_anniversary_ultimate.png]]
 
-AMX 40
+# AMX 40
 
 [[https://github.com/xel10/Markdown/blob/master/Imagenes/kisspng-world-of-tanks-amx-40-amx-40-tank-5b10765ea62495.4989260515278055346805.png]]
 
 
-Tiger 131
+# Tiger 131
 
 [[https://github.com/xel10/Markdown/blob/master/Imagenes/tiger_131__standard.png]]
 
