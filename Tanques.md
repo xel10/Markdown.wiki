@@ -1,5 +1,3 @@
-test
-
 
 Ejemplos tankes
 
@@ -27,3 +25,14 @@ Ejemplos tankes
 
 [[https://github.com/xel10/Markdown/blob/master/Imagenes/tiger_131__standard.png]]
 
+# Super Pershing
+
+[[https://github.com/xel10/Markdown/blob/master/Imagenes/world-of-tanks-png-2.png]]
+
+# T-34 
+
+[[https://github.com/xel10/Markdown/blob/master/Imagenes/world-of-tanks-png-1.png]]
+
+# T-34-3
+
+[[https://github.com/xel10/Markdown/blob/master/Imagenes/world-of-tanks-png-5.png]] 
