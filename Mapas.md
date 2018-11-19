@@ -91,7 +91,6 @@ Las batallas de World of Tanks se desarrollan en mapas con diferentes ambientaci
 
 ￼-Borde del imperio
 
-￼
 
 ## Mapas eliminados
 
