@@ -4,11 +4,11 @@ Welcome to the Markdown wiki!
 
 [[https://github.com/xel10/Markdown/blob/master/Imagenes/logowot.png]]
 
-[Naciones](Naciones)
+
 
 ## WOT
 
-World of Tanks, comúnmente conocido como WoT, es un juego de tanques free to play desarrollado por Wargaming, que incluye vehículos de guerra con precisión semi-histórica. World of Tanks incluye más de 550 vehículos blindados de Alemania, la Unión Soviética, Estados Unidos, Francia, Reino Unido, China, Japón, Checoslovaquia, Suecia, ￼￼Italia y Polonia. Los vehículos han sido detallados y modelados con precisión histórica
+World of Tanks, comúnmente conocido como WoT, es un juego de [Tanques](Tanques) free to play desarrollado por Wargaming, que incluye vehículos de guerra con precisión semi-histórica. World of Tanks incluye más de 550 vehículos blindados de Alemania, la Unión Soviética, Estados Unidos, Francia, Reino Unido, China, Japón, Checoslovaquia, Suecia, ￼￼Italia y Polonia. Los vehículos han sido detallados y modelados con precisión histórica
 
 World of Tanks es el primer juego de la compañía bielorrusa Wargaming en ser lanzado bajo el modelo free to play, por el cual se lanza el juego gratuitamente, financiándolo a través de los micropagos en forma de oro utilizados para acceder a tanques especiales.10​
 
