@@ -1,5 +1,7 @@
 # Naciones actuales:
+
 [Home](home)
+
 Unión Soviética.
 
 [[https://github.com/xel10/Markdown/blob/master/Imagenes/Uni%C3%B3n_Sovi%C3%A9tica.png]]
