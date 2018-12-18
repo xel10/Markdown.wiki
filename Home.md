@@ -14,7 +14,7 @@ World of Tanks es el primer juego de la compañía bielorrusa Wargaming en ser l
 
 World of Tanks mantiene un Guinness World Records en la categoría de "Mayor cantidad de jugadores en línea simultáneamente en un servidor de MMO", aunque su género específico se mantiene discutible. El récord fue registrado el 23 de enero de 2011, cuando el número de jugadores en el servidor ruso del juego alcanzó la cifra de 91,311​ y se volvió a batir en marzo de 2013 con más de 800,000 jugadores conectados simultáneamente.
 
-​El cliente para Windows de World of Tanks está disponible en varios [Naciones](idiomas) dependiendo del servidor al cual este dirigido, el cliente del servidor norteamericano incluye inglés, español, portugués, francés y coreano, apuntando a Norteamérica, Latinoamérica y Asia (a excepción de China, que cuenta con su propio servidor).
+​El cliente para Windows de World of Tanks está disponible en varios [Idiomas](Naciones) dependiendo del servidor al cual este dirigido, el cliente del servidor norteamericano incluye inglés, español, portugués, francés y coreano, apuntando a Norteamérica, Latinoamérica y Asia (a excepción de China, que cuenta con su propio servidor).
 
 
 
